@@ -1,0 +1,6 @@
+# 数据文件不入库
+MER_data/RawData/
+*.xlsx
+*.tsv
+*.fa
+.Rhistory
